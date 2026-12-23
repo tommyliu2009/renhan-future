@@ -6,4 +6,4 @@
 - [首頁](https://web23.subsidyking.tw/)：總覽、發展藍圖、情報中心、風險案例、台灣補助與標案、國別布局
 - [中小微企業專區](https://web23.subsidyking.tw/sme.html)
 
-維護：仁禾管理顧問
+維護：仁禾資訊管理
