@@ -2,8 +2,26 @@
 
 > 仁瀚未來儀表板：仁瀚集團2027台灣、2028大陸東南省份與馬來西亞的發展藍圖，彙整補助、標案、政策法規、商機與風險案例。
 
-## 主要頁面
-- [首頁](https://web23.subsidyking.tw/)：總覽、發展藍圖、情報中心、風險案例、台灣補助與標案、國別布局
-- [中小微企業專區](https://web23.subsidyking.tw/sme.html)
+- 網址：https://web23.subsidyking.tw/
+- 資料更新：每日自動更新（最後建置：2026-12-26）
 
-維護：仁禾資訊管理
+## 主要頁面
+- [首頁儀表板](https://web23.subsidyking.tw/)：彙整 2027 台灣、2028 大陸東南省份與馬來西亞發展藍圖、公開情報、風險案例與台灣補助／標案追蹤
+- [中小微企業專區](https://web23.subsidyking.tw/sme.html)：支持及壯大中小微企業方案之 116 年度預算流向、受理中案件與期限、客戶申請準備、申請流程與租稅優惠
+
+## 首頁區塊（錨點）
+- [總覽](https://web23.subsidyking.tw/#overview)：跨區域進度與最新情報摘要
+- [發展藍圖](https://web23.subsidyking.tw/#blueprint)：年度與區域階段性推進規劃
+- [情報中心](https://web23.subsidyking.tw/#intel)：政策法規、產業動態與商機公開資訊整理
+- [風險案例](https://web23.subsidyking.tw/#risk)：出海與營運風險案例整理（引以為戒）
+- [台灣補助與標案](https://web23.subsidyking.tw/#tw)：依事業別自動篩選之政府補助與招標案件
+- [國別布局與進入前關卡](https://web23.subsidyking.tw/#countries)：台灣、大陸東南省份與馬來西亞進入前檢核關卡
+- [資料說明](https://web23.subsidyking.tw/#about)：資料查證標註（已讀原文／僅搜尋摘要待查原文）與免責聲明
+
+## 資料與免責聲明
+- 本站為公開資訊整理，不構成法律、稅務或投資建議；出海或決策前請查證原文並諮詢專業人士。
+
+## 維護與聯絡
+- 維護單位：仁禾資訊管理
+- Email：tommyliu2009@gmail.com
+- Line 帳號：tommyliu2009
